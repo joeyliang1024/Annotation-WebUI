@@ -1,0 +1,10 @@
+# .streamlit/config.toml
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true # Recommended security setting
+
+# Add these two lines for SSL
+sslCertFile = ""
+sslKeyFile = ""
